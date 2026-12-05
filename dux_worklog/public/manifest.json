@@ -1,0 +1,16 @@
+{
+  "name": "WorkLog",
+  "short_name": "WorkLog",
+  "description": "Daily work log — add entries through the day, summary mail at 6 AM.",
+  "start_url": "/worklog",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#F3F4F7",
+  "theme_color": "#5C4DE6",
+  "icons": [
+    { "src": "/assets/dux_worklog/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/assets/dux_worklog/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/assets/dux_worklog/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

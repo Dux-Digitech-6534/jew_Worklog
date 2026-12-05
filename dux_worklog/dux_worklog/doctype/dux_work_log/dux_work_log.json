@@ -1,0 +1,246 @@
+{
+ "actions": [],
+ "allow_rename": 0,
+ "autoname": "format:WL-{log_date}-{####}",
+ "creation": "2026-11-27 15:30:00.000000",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "user",
+  "full_name",
+  "column_break_main",
+  "log_date",
+  "status",
+  "section_entries",
+  "items",
+  "total_hours",
+  "section_summary",
+  "summary",
+  "plan_tomorrow",
+  "section_late",
+  "is_late",
+  "late_reason",
+  "column_break_late",
+  "approved_by",
+  "approver_comment",
+  "section_tracking",
+  "submitted_on",
+  "auto_submitted",
+  "edit_count",
+  "column_break_tracking",
+  "edit_requested",
+  "edit_request_reason",
+  "reopened",
+  "digest_sent_on"
+ ],
+ "fields": [
+  {
+   "fieldname": "user",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "User",
+   "options": "User",
+   "reqd": 1,
+   "search_index": 1
+  },
+  {
+   "fetch_from": "user.full_name",
+   "fieldname": "full_name",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Full Name",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_main",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "log_date",
+   "fieldtype": "Date",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Date",
+   "reqd": 1,
+   "search_index": 1
+  },
+  {
+   "default": "Draft",
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Status",
+   "options": "Draft\nSubmitted\nPending Approval\nApproved\nRejected"
+  },
+  {
+   "fieldname": "section_entries",
+   "fieldtype": "Section Break",
+   "label": "Entries"
+  },
+  {
+   "fieldname": "items",
+   "fieldtype": "Table",
+   "label": "Entries",
+   "options": "DUX Work Log Item"
+  },
+  {
+   "fieldname": "total_hours",
+   "fieldtype": "Float",
+   "label": "Total Hours",
+   "precision": "2",
+   "read_only": 1
+  },
+  {
+   "fieldname": "section_summary",
+   "fieldtype": "Section Break",
+   "label": "Summary"
+  },
+  {
+   "fieldname": "summary",
+   "fieldtype": "Small Text",
+   "label": "Summary of the Day"
+  },
+  {
+   "fieldname": "plan_tomorrow",
+   "fieldtype": "Small Text",
+   "hidden": 1,
+   "label": "Plan for Tomorrow"
+  },
+  {
+   "collapsible": 1,
+   "fieldname": "section_late",
+   "fieldtype": "Section Break",
+   "label": "Late / Missed Day"
+  },
+  {
+   "default": "0",
+   "fieldname": "is_late",
+   "fieldtype": "Check",
+   "label": "Filled Late",
+   "read_only": 1
+  },
+  {
+   "fieldname": "late_reason",
+   "fieldtype": "Small Text",
+   "label": "Reason for Late Fill"
+  },
+  {
+   "fieldname": "column_break_late",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "approved_by",
+   "fieldtype": "Link",
+   "label": "Decided By",
+   "options": "User",
+   "read_only": 1
+  },
+  {
+   "fieldname": "approver_comment",
+   "fieldtype": "Small Text",
+   "label": "Approver Comment"
+  },
+  {
+   "collapsible": 1,
+   "fieldname": "section_tracking",
+   "fieldtype": "Section Break",
+   "label": "Tracking"
+  },
+  {
+   "fieldname": "submitted_on",
+   "fieldtype": "Datetime",
+   "label": "Submitted On",
+   "read_only": 1
+  },
+  {
+   "default": "0",
+   "fieldname": "auto_submitted",
+   "fieldtype": "Check",
+   "label": "Auto-sent at 6 AM",
+   "read_only": 1
+  },
+  {
+   "default": "0",
+   "fieldname": "edit_count",
+   "fieldtype": "Int",
+   "label": "Edits Before Submit",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_tracking",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "0",
+   "fieldname": "edit_requested",
+   "fieldtype": "Check",
+   "label": "Edit Requested"
+  },
+  {
+   "fieldname": "edit_request_reason",
+   "fieldtype": "Small Text",
+   "label": "Edit Request Reason"
+  },
+  {
+   "default": "0",
+   "fieldname": "reopened",
+   "fieldtype": "Check",
+   "label": "Reopened by Admin",
+   "read_only": 1
+  },
+  {
+   "fieldname": "digest_sent_on",
+   "fieldtype": "Datetime",
+   "label": "Included in Daily Mail On",
+   "read_only": 1
+  }
+ ],
+ "index_web_pages_for_search": 0,
+ "links": [],
+ "modified": "2026-11-27 15:30:00.000000",
+ "modified_by": "Administrator",
+ "module": "Dux Worklog",
+ "name": "DUX Work Log",
+ "naming_rule": "Expression",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Work Log Admin",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "if_owner": 1,
+   "read": 1,
+   "role": "Work Log User",
+   "write": 1
+  }
+ ],
+ "sort_field": "log_date",
+ "sort_order": "DESC",
+ "states": [],
+ "title_field": "full_name",
+ "track_changes": 1
+}

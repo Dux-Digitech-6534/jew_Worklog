@@ -1,0 +1,68 @@
+{
+ "actions": [],
+ "creation": "2026-11-27 15:30:00.000000",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "category",
+  "description",
+  "from_time",
+  "to_time",
+  "hours",
+  "work_status"
+ ],
+ "fields": [
+  {
+   "default": "Other",
+   "fieldname": "category",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Category",
+   "options": "ERP Support\nDevelopment\nServer / IT\nNetwork\nMeeting\nSupport\nDocumentation\nTraining\nSite Visit\nOther"
+  },
+  {
+   "fieldname": "description",
+   "fieldtype": "Small Text",
+   "in_list_view": 1,
+   "label": "What was done",
+   "reqd": 1
+  },
+  {
+   "fieldname": "from_time",
+   "fieldtype": "Time",
+   "label": "From"
+  },
+  {
+   "fieldname": "to_time",
+   "fieldtype": "Time",
+   "label": "To"
+  },
+  {
+   "fieldname": "hours",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "label": "Hours",
+   "precision": "2"
+  },
+  {
+   "default": "Done",
+   "fieldname": "work_status",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Status",
+   "options": "Done\nIn Progress\nBlocked"
+  }
+ ],
+ "istable": 1,
+ "links": [],
+ "modified": "2026-11-27 15:30:00.000000",
+ "modified_by": "Administrator",
+ "module": "Dux Worklog",
+ "name": "DUX Work Log Item",
+ "owner": "Administrator",
+ "permissions": [],
+ "sort_field": "creation",
+ "sort_order": "ASC",
+ "states": []
+}

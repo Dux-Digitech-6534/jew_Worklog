@@ -1,0 +1,107 @@
+{
+ "actions": [],
+ "creation": "2026-11-27 15:30:00.000000",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "enabled",
+  "hod_user",
+  "send_time_note",
+  "live_from",
+  "column_break_a",
+  "skip_sundays",
+  "notify_defaulters",
+  "missed_day_window",
+  "section_recipients",
+  "recipients"
+ ],
+ "fields": [
+  {
+   "default": "1",
+   "fieldname": "enabled",
+   "fieldtype": "Check",
+   "label": "Send the daily mail"
+  },
+  {
+   "description": "Only recipient of the scheduled combined missed-summary alert.",
+   "fieldname": "hod_user",
+   "fieldtype": "Link",
+   "label": "HOD",
+   "options": "User"
+  },
+  {
+   "default": "Every morning at 6:00 AM (IST) for the previous day",
+   "fieldname": "send_time_note",
+   "fieldtype": "Data",
+   "label": "When the mail goes",
+   "read_only": 1
+  },
+  {
+   "description": "Days before this date are never counted as missed.",
+   "fieldname": "live_from",
+   "fieldtype": "Date",
+   "label": "Live from"
+  },
+  {
+   "fieldname": "column_break_a",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "1",
+   "description": "No missed-summary emails for Sundays. A Sunday digest is sent only if someone logged work.",
+   "fieldname": "skip_sundays",
+   "fieldtype": "Check",
+   "label": "Sunday is off"
+  },
+  {
+   "default": "1",
+   "description": "At 6 AM, send the HOD one combined email listing everyone who missed the previous day.",
+   "fieldname": "notify_defaulters",
+   "fieldtype": "Check",
+   "label": "Email HOD about missed WorkLogs"
+  },
+  {
+   "default": "7",
+   "description": "How many days a person has to fill in a missed day (needs admin approval).",
+   "fieldname": "missed_day_window",
+   "fieldtype": "Int",
+   "label": "Days allowed to fill a missed day"
+  },
+  {
+   "fieldname": "section_recipients",
+   "fieldtype": "Section Break",
+   "label": "Who gets the daily mail"
+  },
+  {
+   "fieldname": "recipients",
+   "fieldtype": "Table",
+   "label": "Recipients",
+   "options": "DUX Work Log Recipient"
+  }
+ ],
+ "issingle": 1,
+ "links": [],
+ "modified": "2026-11-27 15:30:00.000000",
+ "modified_by": "Administrator",
+ "module": "Dux Worklog",
+ "name": "DUX Work Log Settings",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "read": 1,
+   "role": "System Manager",
+   "write": 1
+  },
+  {
+   "create": 1,
+   "read": 1,
+   "role": "Work Log Admin",
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "track_changes": 1
+}
